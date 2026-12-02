@@ -97,7 +97,7 @@ export const journey: JourneyEntry[] = [
     period: "07/12/2025-Up to date",
     description: "As CTO, I guide NavaRise’s technical direction, lead development, and make architectural decisions that support its educational mission. My work brings software development and community purpose together.",
     mission: "NavaRise offers free, accessible education and practical skills programs for Afghan youth, spanning language learning, digital skills, and leadership.",
-    website: "https://navarise.vercel.app/",
+    website: "https://navarise.org/",
     focus: ["Technical leadership", "Accessible learning", "Digital skills"],
   },
 ];

@@ -129,7 +129,7 @@ export const projects: Project[] = [
       "Next.js SEO & Metadata",
       "PNPM / npm",
     ],
-    website: "https://navarise.vercel.app/",
+    website: "https://navarise.org/",
   },
   {
     id: "farm-management-system",
